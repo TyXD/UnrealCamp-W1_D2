@@ -134,6 +134,8 @@
     - 오브젝트를 선택하면 **기즈모**라고 불리는 파란색, 빨간색, 초록색 화살표의 조합이 보여진다.
     - 또한 선택한 오브젝트를 드래그하여 오브젝트의 위치도 변경이 가능하다.
       
+<img width="1371" height="1020" alt="Image" src="https://github.com/user-attachments/assets/ef3ec01f-8de6-407c-8ea0-abc5d2af3f53" />
+      
 ### 1. 뷰포트 내 오브젝트 용어 정리
 
 - **월드**
@@ -157,14 +159,13 @@
     - 특징
         - 레벨 파일은 `.umap` 확장자를 가진다.
         - `Type==World`로 검색하면 해당 프로젝트 내 레벨 파일들을 볼 수 있다.
-            
-            ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/d1f35782-d4da-476d-8bf4-7c2404ccd93b/image.png)
+
+<img width="1833" height="772" alt="Image" src="https://github.com/user-attachments/assets/b09da86a-0c6a-48ce-bba7-2ed8ab0f7d61" />
             
 
 - **액터**
     
-  (https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/26464485-d6f6-4acb-87dc-50c0a6f87737/image.png)
- 
+<img width="1519" height="802" alt="Image" src="https://github.com/user-attachments/assets/ff49a00b-a6a9-4a13-9435-f16301681e36" />
     
     - 정의
         - 액터는 언리얼 엔진 월드 내에서 존재하는 모든 오브젝트를 의미한다.
@@ -177,9 +178,9 @@
         - Blueprint 또는 C++로 커스텀 액터를 만들 수 있다.
 
 - **폰**
-    
-    ![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/57fb540a-4753-4618-90f5-a097a7c68ec6/image.png)
-    
+
+<img width="1924" height="1014" alt="Image" src="https://github.com/user-attachments/assets/e73866d9-6730-48d1-9a09-82ce7245d36d" />
+
     - 정의
         - 폰은 액터의 일종으로, **플레이어나 AI가 조종할 수 있는 오브젝트**를 의미한다.
         - 일반적인 오브젝트가 아니며 게임의 캐릭터를 구현하는 데 주로 사용됩니다.
@@ -194,70 +195,88 @@
 
 ### 2. 실제로 게임 테스트 해보기
 
-우선 예제 콘텐츠를 실행하고 콘텐츠 브라우저에서 `/All/Game/LearningKit_Games/Blueprints/PlayerCharacter`폴더로 이동을 한다.
+우선 예제 콘텐츠를 실행하고 콘텐츠 브라우저에서 `/All/Game/EOL_Content`폴더로 이동을 한다.
 
-폴더 안에 블루프린트 클래스 1개와 인터페이스 1개가 저장되어 있다. 이중 블루프린트 클래스 1개를 메인 레벨에 있는 섬 내부로 배치시킨다. 
+폴더 안에 블루프린트 클래스 1개와 인터페이스 1개가 저장되어 있다. 이중 블루프린트 클래스 1개를 메인 레벨로 배치시킨다.
 
-![                                                  *바로 이 무인도에 우리 주인공을 스폰시킬겁니다!*](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/ca93f077-8538-4f3f-991b-ad057f0821b8/image.png)
+이러면 플레이어가 조종할 수 있는 캐릭터가 생기게 된다. 실제로 게임을 한 번 플레이를 진행해보자.
 
-                                                  *바로 이 무인도에 우리 주인공을 스폰시킬겁니다!*
-
-**뷰포트에 보이는 저 섬 내부로 블루프린트 클래스를 드래그 앤 드롭** 해주시면 이제 다음과 같이 캐릭터를 배치할 수 있다.
-
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/0c5ba229-32de-4193-82c2-8442b9d95d8d/image.png)
-
-플레이어가 조종할 수 있는 캐릭터가 생겼으니 실제로 게임을 한 번 플레이를 진행해보자.
+<img width="2524" height="481" alt="Image" src="https://github.com/user-attachments/assets/b7a0920b-b172-4886-bcf8-8966fe4a5646" />
 
 상단에 있는 초록색 삼각형이 플레이 버튼을 누르게 되면 이제 게임을 실제로 플레이할 수 있게 된다. 
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/15ed1320-bff3-4fb0-94ad-eaba96608164/image.png)
+<img width="2120" height="1134" alt="Image" src="https://github.com/user-attachments/assets/2ed5b6dd-af88-474b-96ab-a312c1f6319d" />
 
 WASD 방향키와 마우스를 이용하여 월드 내를 자유롭게 탐사할 수 있다. 만약 캐릭터에 설정이 되어있다면 점프도 가능하다.
 
 ### 3. 좌표계 알아보기
 
-이제, 공간들을 돌아다녀봤으니 플레이를 멈추고 다시 나와서 뷰포트를 살펴보면 좌측에, **좌표계**를 보여주는 **기즈모**가 존재한다. 기즈모는 **왼손 좌표계**를 사용한다.
+이제, 공간들을 돌아다녀봤으니 플레이를 멈추고 다시 나와서 뷰포트를 살펴보면 좌측에,
 
-또한, 좌표계는 로컬 좌표계와 월드 좌표계로 구분된다. 캐릭터를 선택하고 E버튼을 눌러 액터를 회전시키면 캐릭터 자체에 달려있는 기즈모가 달라지는 것을 확인 할 수 있다.
+**좌표계**를 보여주는 **기즈모**가 존재한다. 기즈모는 **왼손 좌표계**를 사용한다.
+
+<img width="520" height="291" alt="Image" src="https://github.com/user-attachments/assets/9f8c11b7-ffba-4120-b1d0-ffd2c2efefb9" />
+
+또한, 좌표계는 로컬 좌표계와 월드 좌표계로 구분된다. 캐릭터를 선택하고 E버튼을 눌러 액터를 회전시키면
+
+캐릭터 자체에 달려있는 기즈모가 달라지는 것을 확인 할 수 있다.
  
 ### 4. 트랜스폼
 
 캐릭터와 같은 오브젝트를 선택한 상황에서 오른쪽의 디테일 창을 보면 `트랜스폼`이란 섹션이 있다.
+
+<img width="951" height="286" alt="Image" src="https://github.com/user-attachments/assets/232a748e-0706-4151-b23b-7eaf499ed256" />
 
 **트랜스폼**은 3D 공간에서 **오브젝트의 위치, 방향, 크기를 결정하는 요소**이다.
 
 트랜스폼은 다음 3가지로 구성되는데, 캐릭터(혹은 다른 액터)를 클릭해서 아래와 같이 조정할 수 있다.
 
 1. **위치 (Position)**: 오브젝트가 월드 어디에 위치하는지 → `W`키로 조정 가능
+
+
+<img width="649" height="715" alt="Image" src="https://github.com/user-attachments/assets/dd7a8774-cf02-43a4-b39f-53c61871799e" />
+
     
 2. **회전 (Rotation)**: 오브젝트가 어떤 방향을 향하고 있는지 → `E`키로 회전 가능
-    
+
+
+<img width="668" height="713" alt="Image" src="https://github.com/user-attachments/assets/cc473a84-f2fd-44a3-8f68-f8743dec9893" />
+
+
 3. **크기 (Scale)**: 오브젝트의 크기 → `R`키로 조정 가능
+   
+
+<img width="714" height="763" alt="Image" src="https://github.com/user-attachments/assets/d4b9f08f-c3a6-4cdd-b10f-706a46639a97" />
 
 ### 5. 머터리얼 
 
-이제 주인공 캐릭터를 클릭하고 디테일 탭을 다시 봐보면 `메시`라는 섹션이 있습니다. 이건 현재 우리 주인공 캐릭터에 어떤 메시가 적용되었는지 확인할 수 있는데요. 우리는 적용된 메시를 복사해서 새로운 메시를 주인공 캐릭터에 적용해볼겁니다!
+캐릭터를 클릭하고 디테일 탭을 다시 보면 `메시`라는 섹션이 있다. 이 섹션으로 현재 캐릭터에 어떤 메시가 적용되었는지 확인할 수 있다.
 
-우선, 아래의 스샷처럼 메시 섹션에서 탐색기 버튼(빨간 박스로 표시된)을 눌러주세요! 그러면, 콘텐츠 브라우저에서 해당 메시가 있는 위치로 이동합니다!
+이제부터 적용된 메시를 복사해서 새로운 메시를 캐릭터에 적용시켜볼 것이다.
 
+<img width="686" height="213" alt="Image" src="https://github.com/user-attachments/assets/d3f47e88-0dbd-42f7-8fa5-baa0ef4e881d" />
 
-그러면, 이제 콘텐츠 브라우저에서 해당 에셋을 우클릭하고 복사하여 만들어주세요! 저는 복사본임을 알기 위해 2라는 숫자를 파일 이름에 추가했습니다.
+첫번째 스크린샷에 있는 메시 섹션에 있는 탐색기 버튼을 누르게 되면, 콘텐츠 브라우저에서 해당 메시가 있는 위치로 이동한다.
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/b7bb0157-9571-4ea3-9034-82d4faec56c9/image.png)
+콘텐츠 브라우저에서 해당 에셋을 우클릭하고 복제한다.
 
-이제 이렇게 복사한 메시 파일을 더블 클릭하면 새로운 편집기가 열릴겁니다.
+<img width="1099" height="680" alt="Image" src="https://github.com/user-attachments/assets/bc2b5316-e014-4e7e-bde1-83ffea2e3541" />
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/66d1c8a0-c67e-423e-9434-9371233e6feb/image.png)
+복사한 메시 파일을 더블 클릭하면 새로운 편집기가 열리게 된다.
 
-우측 중하단 보시면 머티리얼 슬롯이라고 보이시죠? 빨간 박스 친 부분을 변경해주면 뼈대는 같되 외형이 아예 달라지는데요! 이유는 해당 메시에 적용된 머티리얼을 바꿔서 그렇습니다!
+<img width="1449" height="1055" alt="Image" src="https://github.com/user-attachments/assets/b3cbefef-64a9-4236-8322-c7e4d023e682" />
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/e7f674f8-8d56-4a9c-98dc-1e6b82d2112b/image.png)
+에셋 디테일을 보면 머티리얼 슬롯이 존재하고 이 부분을 변경해주면 뼈대는 같되 해당 메시에 적용된 머티리얼을 바뀌어 외형이 변하게 된다.
 
-이렇게 변경이 가능하죠! 근데, 뭔가 그냥 있는 머티리얼을 적용하기보단 나만의 머티리얼로 만들고 싶다면 적용된 머티리얼도 복사해서 열면 다음과 같은 블루프린트 에디터가 뜹니다.
+<img width="1971" height="1114" alt="Image" src="https://github.com/user-attachments/assets/2384260c-6ce4-4bd1-a0da-1f643f105830" />
 
-![image.png](https://prod-files-secure.s3.us-west-2.amazonaws.com/83c75a39-3aba-4ba4-a792-7aefe4b07895/0ab57b20-a8bb-48b3-b8d7-9daeee46458f/image.png)
+기존에 제공하는 머티리얼을 적용하는것도 가능하지만 나만의 머티리얼도 제작이 가능하다.
 
-이 블루프린트에서 보이는 수치들을 조정하면 머티리얼도 달라지는데요! 각각의 속성들이 무엇을 뜻하는지는 나중에 자세히 배울테니 여기선 일단 숫자만 조정해보면서 뭔가가 변하는구나~ 라고 이해만 하고 넘어가시면 되겠습니다!
+적용된 머티리얼도 복제하고 더블 클릭하면 다음과 같은 블루프린트 에디터 편집기가 열리게 된다.
+
+<img width="1191" height="881" alt="Image" src="https://github.com/user-attachments/assets/4421b2d9-012b-4740-8551-6d7e68f333cc" />
+
+블루프린트에서 보이는 수치들을 조정하면 머티리얼의 모습도 달라진다.
 
 ## 3. 내일 학습 할 것은 무엇인지
 
